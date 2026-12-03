@@ -100,6 +100,7 @@ from trustrail.exceptions import (
     MCPOAuthAuthorizationError,
     MCPOAuthDownstreamCredentialError,
     MCPPrimitiveError,
+    MCPSamplingError,
     MCPServerOnboardingError,
     MCPToolDefinitionError,
     MCPTransportError,
@@ -208,6 +209,12 @@ from trustrail.mcp_onboarding import (
     StaticMCPServerSandboxAttestationVerifier,
 )
 from trustrail.mcp_primitives import MCPPrimitiveGuard
+from trustrail.mcp_sampling import (
+    MCPSamplingGuard,
+    SamplingConsentVerifier,
+    SamplingLabelVerifier,
+    SamplingScreener,
+)
 from trustrail.mcp_transport import (
     MCPTransportAuditSink,
     MCPTransportGuard,
@@ -724,6 +731,16 @@ from trustrail.models.mcp_primitives import (
     MCPResourceTemplateArgument,
     MCPResourceTemplateDefinition,
     MCPSubscriptionIdentity,
+)
+from trustrail.models.mcp_sampling import (
+    SamplingCode,
+    SamplingGrant,
+    SamplingIdentity,
+    SamplingMessage,
+    SamplingPermit,
+    SamplingPolicy,
+    SamplingRequest,
+    SamplingResult,
 )
 from trustrail.models.mcp_transport import (
     MCPDNSResolution,
@@ -1680,6 +1697,8 @@ __all__ = [
     "MCPResourceDefinition",
     "MCPResourceTemplateArgument",
     "MCPResourceTemplateDefinition",
+    "MCPSamplingError",
+    "MCPSamplingGuard",
     "MCPSecretDelivery",
     "MCPServerCommand",
     "MCPServerConsentGrant",
@@ -1896,6 +1915,17 @@ __all__ = [
     "RuntimeRecoveryGrant",
     "RuntimeRecoveryGrantVerifier",
     "SafeOutputHandler",
+    "SamplingCode",
+    "SamplingConsentVerifier",
+    "SamplingGrant",
+    "SamplingIdentity",
+    "SamplingLabelVerifier",
+    "SamplingMessage",
+    "SamplingPermit",
+    "SamplingPolicy",
+    "SamplingRequest",
+    "SamplingResult",
+    "SamplingScreener",
     "SandboxAttestation",
     "SandboxAttestationVerifier",
     "SandboxControl",
