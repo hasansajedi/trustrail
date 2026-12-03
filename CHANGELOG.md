@@ -9,6 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- OWASP AISVS C10 server-initiated MCP sampling admission with authenticated
+  request binding, explicit consent grants for context/tools/model/destination,
+  shared nested budgets, single-use permits, cancellation, and screened result
+  release ([#127](https://github.com/hasansajedi/trustrail/issues/127)).
+
 - OWASP AISVS C10 MCP transport admission with canonical endpoint, Host, and
   Origin allow-lists; TLS and peer-identity requirements; DNS rebinding and
   private-address defenses; explicit trusted-proxy chains; version downgrade

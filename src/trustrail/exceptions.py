@@ -80,6 +80,14 @@ class ConfigurationError(AegisRailError):
     pass
 
 
+class MCPSamplingError(AegisRailError):
+    """Raised when MCP sampling admission, inference, or release is denied."""
+
+    def __init__(self, code: str) -> None:
+        super().__init__(f"MCP sampling denied: {code}")
+        self.code = code
+
+
 class BrowserIsolationError(AegisRailError):
     """Raised when a browser observation, action, or download is denied."""
 
